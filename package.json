@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "Cross-harness mid-flight steering bus, deterministic <10ms guardrails, and Git-versioned .steer/rules.yaml for AI coding agents.",
   "license": "MIT",
+  "homepage": "https://github.com/waitaoxiao985/gitsteer#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waitaoxiao985/gitsteer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/waitaoxiao985/gitsteer/issues"
+  },
   "type": "module",
   "bin": {
     "gitsteer": "./dist/src/cli.js"
@@ -13,6 +21,7 @@
   "files": [
     "dist/src",
     "README.md",
+    "README.zh-CN.md",
     "LICENSE",
     ".steer"
   ],
