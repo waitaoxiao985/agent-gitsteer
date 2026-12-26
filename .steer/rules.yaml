@@ -1,0 +1,36 @@
+# GitSteer repository rules (.steer/rules.yaml)
+# Deterministic <10ms guardrails evaluated synchronously inside PreToolUse/PostToolUse hooks.
+version: 1
+
+limits:
+  max_consecutive_errors: 3
+  max_steps_per_session: 120
+  max_steer_body_chars: 300
+
+protected_paths:
+  - pattern: ".env"
+    action: deny
+    reason: "Do not modify .env files directly without explicit human approval."
+  - pattern: ".env.*"
+    action: deny
+    reason: "Environment secret files are protected by .steer/rules.yaml."
+  - pattern: "**/*.pem"
+    action: deny
+    reason: "Private keys and certificates are protected."
+  - pattern: ".git/**"
+    action: deny
+    reason: "Never mutate .git internals directly."
+
+secret_patterns:
+  - name: "openai_or_sk_key"
+    regex: "sk-[A-Za-z0-9_-]{20,}"
+    action: deny
+  - name: "aws_access_key"
+    regex: "AKIA[0-9A-Z]{16}"
+    action: deny
+  - name: "github_pat"
+    regex: "ghp_[A-Za-z0-9]{30,}"
+    action: deny
+
+steering_notes:
+  - "Prefer minimal, reversible edits and verify with targeted tests."
