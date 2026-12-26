@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="GitSteer Banner" width="100%" />
+<img src="assets/banner.svg" alt="agent-gitsteer Banner" width="100%" />
 
 <p>
   <strong>给运行中的 AI 编码 Agent 装上“耳朵”、确定性护栏与 Git 可版本化的防跑偏规则。</strong>
 </p>
 
 <p>
-  <a href="https://github.com/waitaoxiao985/gitsteer/actions/workflows/ci.yml"><img src="https://github.com/waitaoxiao985/gitsteer/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/waitaoxiao985/agent-gitsteer/actions/workflows/ci.yml"><img src="https://github.com/waitaoxiao985/agent-gitsteer/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-34d399.svg" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/node-%3E%3D22.13-339933.svg?logo=node.js&logoColor=white" alt="Node.js >= 22.13" />
   <img src="https://img.shields.io/badge/runtime%20deps-0-38bdf8.svg" alt="零运行时依赖" />
@@ -80,8 +80,8 @@ flowchart LR
 **环境要求：** Node.js `>= 22.13.0`（已在 Windows 11 + `v24.14.0` 实测验证）。Git 为可选（用于 `redirect`/`abort` 自动快照）。
 
 ```bash
-git clone https://github.com/waitaoxiao985/gitsteer.git
-cd gitsteer
+git clone https://github.com/waitaoxiao985/agent-gitsteer.git
+cd agent-gitsteer
 npm install
 npm run build
 npm test
@@ -144,7 +144,7 @@ node dist/src/cli.js snapshots
   "mcpServers": {
     "gitsteer": {
       "command": "node",
-      "args": ["/你的绝对路径/gitsteer/dist/src/cli.js", "mcp"]
+      "args": ["/你的绝对路径/agent-gitsteer/dist/src/cli.js", "mcp"]
     }
   }
 }

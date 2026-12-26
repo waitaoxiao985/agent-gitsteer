@@ -1,18 +1,19 @@
 {
-  "name": "gitsteer",
+  "name": "agent-gitsteer",
   "version": "0.1.0",
   "description": "Cross-harness mid-flight steering bus, deterministic <10ms guardrails, and Git-versioned .steer/rules.yaml for AI coding agents.",
   "license": "MIT",
-  "homepage": "https://github.com/waitaoxiao985/gitsteer#readme",
+  "homepage": "https://github.com/waitaoxiao985/agent-gitsteer#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/waitaoxiao985/gitsteer.git"
+    "url": "git+https://github.com/waitaoxiao985/agent-gitsteer.git"
   },
   "bugs": {
-    "url": "https://github.com/waitaoxiao985/gitsteer/issues"
+    "url": "https://github.com/waitaoxiao985/agent-gitsteer/issues"
   },
   "type": "module",
   "bin": {
+    "agent-gitsteer": "./dist/src/cli.js",
     "gitsteer": "./dist/src/cli.js"
   },
   "exports": {
@@ -42,6 +43,7 @@
     "antigravity",
     "claude-code",
     "guardrails",
+    "agent-gitsteer",
     "gitsteer"
   ],
   "devDependencies": {
